@@ -8,6 +8,9 @@
   <p>
     <a href="#-about-me">About</a> •
     <a href="#-tech-stack">Tech Stack</a> •
+    <a href="#-projects">Projects</a> •
+    <a href="#-publications">Publications</a> •
+    <a href="#-awards">Awards</a> •
     <a href="#-github-analytics">Analytics</a>
   </p>
   <img src="https://komarev.com/ghpvc/?username=thomashwang0519&label=Profile%20Views&color=2a5298&style=flat-square" alt="Profile Views" />
@@ -26,6 +29,31 @@
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+---
+
+## 🚀 Projects
+
+### [CmdVee](https://github.com/thomashwang0519/CmdVee)
+> Windows `Win + V`에서 영감을 받은 Swift / SwiftUI / AppKit 기반의 macOS 메뉴바 클립보드 매니저
+
+- **주요 기능**: 텍스트·이미지·파일 경로 자동 저장, `Option + V` 즉시 붙여넣기, 중요 항목 고정(Pin), 제외 앱 설정, 보관 개수(10~50개) 및 재부팅 후 유지 옵션 지원
+- **환경**: macOS 14.0 (Sonoma) 이상
+- **링크**: [GitHub Repository](https://github.com/thomashwang0519/CmdVee)
+
+---
+
+## 📄 Publications
+
+- **OpenCV를 활용한 마스크 착용 확인 시스템 설계 및 구현** *(A Design and Implementation of Mask Wearing Face Detection System by OpenCV)*
+  - **학회**: 한국정보처리학회 학술대회논문집 (`Annual Conference of KIPS`), pp. 177–180 (2021.11)
+  - **링크**: [KoreaScience 원문 보기](https://koreascience.kr/article/CFKO202133649142998.view?orgId=anpor&hide=breadcrumb,journalinfo)
+
+---
+
+## 🏆 Awards
+
+- *(수상 이력 업데이트 예정)*
 
 ---
 
